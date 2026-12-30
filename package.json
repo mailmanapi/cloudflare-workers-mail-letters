@@ -1,0 +1,18 @@
+{
+  "name": "cloudflare-workers-mail-letters",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "letter": "node scripts/try.mjs",
+    "check": "tsc --noEmit",
+    "deploy": "wrangler d1 migrations apply mail-letters --remote && wrangler deploy"
+  },
+  "dependencies": {
+    "mailmanapi": "^1.11.5"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261227.1",
+    "typescript": "^5.9.0",
+    "wrangler": "^4.177.0"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "mail-letters",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  // Every day at 14:00 UTC
+  "triggers": { "crons": ["0 14 * * *"] },
+  // npx wrangler d1 create mail-letters, then put the ID it prints here
+  "d1_databases": [{ "binding": "DB", "database_name": "mail-letters", "database_id": "00000000-0000-0000-0000-000000000000" }]
+}
