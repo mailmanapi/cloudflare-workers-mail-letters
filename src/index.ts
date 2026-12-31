@@ -11,7 +11,7 @@ interface Env {
 type Letter = { id: string; name: string; line1: string; line2: string | null; city: string; state: string; zip: string; text: string };
 
 /** The address your letters come from. Put yours here. */
-const FROM = { name: "Alder Bike Works", line1: "206 Washington St SW", city: "Atlanta", state: "GA", zip: "30334" };
+const FROM = { name: "Alder Bike Works", line1: "300 S Adams St", city: "Tallahassee", state: "FL", zip: "32301" };
 
 async function client(env: Env) {
   if (env.MAILMANAPI_KEY) return new MailmanAPI({ apiKey: env.MAILMANAPI_KEY });
